@@ -74,7 +74,7 @@ The Random Forest model showed strong performance with a high R² score, indicat
 
 Clone this repository:
 
-git clone https://github.com/yourusername/house-price-prediction.git
+git clone https://github.com/rijuljamwal/House_price_prediction
 
 Navigate to the project directory:
 
